@@ -1,3 +1,5 @@
+
+
 # JenkinsPasswordSpray
 JenkinsPasswordSpray is a tool witten in PowerShell to perform password spraying attacks against users of a [Jenkins](https://jenkins.io/) instance. Be careful not to lock out accounts!
 
@@ -10,7 +12,7 @@ The following command will spray against a list of users and attempt to authenti
 
 The script will also try to help you clean up your URL if it's invalid or contains trailing elements like `/login`, as this will make the URL invalid for password spraying. But because your target Jenkins instance might be located in a subdirectory, this feature asks for confirmation before trimming the URL.
 
-Type `Get-Help Invoke-JenkinsPasswordSpra` to see the different options.
+Type `Get-Help Invoke-JenkinsPasswordSpray` to see the different options.
 
 ### Example command
 
